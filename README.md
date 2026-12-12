@@ -103,15 +103,15 @@ Every challenge is single-use and time-bounded. The server claims challenges ato
 ```mermaid
 flowchart TD
     A["Candidate starts Surprise Re-check"] --> B["WebAuthn Passkey Assertion"]
-    B -->|Valid & unused| C["Server marks webauthn_auth = passed"]
-    B -->|Wrong passkey / expired| F1["Log Failed + Reject"]
-    C --> D["Issue liveness_recheck (nonce + TTL)"]
+    B -->|Valid and unused| C["Server marks webauthn_auth = passed"]
+    B -->|Wrong passkey or expired| F1["Log Failed + Reject"]
+    C --> D["Issue liveness_recheck with nonce and TTL"]
     D --> E["Candidate performs gestures + extracts 128-d embedding"]
     E --> G{"Atomic claim: used_at IS NULL AND passkeyChallengeId unconsumed?"}
-    G -->|No (replayed / missing passkey)| F2["Log Failed + Reject (400)"]
+    G -->|No: replayed or missing passkey| F2["Log Failed + Reject 400"]
     G -->|Yes| H{"Face Count == 1 AND Cosine >= Threshold?"}
     H -->|Multi-face| R1["Log: Needs Human Review"]
-    H -->|Mismatch| F3["Log: Failed (Face continuity mismatch)"]
+    H -->|Mismatch| F3["Log: Failed - Face continuity mismatch"]
     H -->|Match + Gestures OK| P1["Log: Passed"]
 ```
 

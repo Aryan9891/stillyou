@@ -31,9 +31,8 @@ It is **not** a magic deepfake detector. Instead, it raises the cost of imperson
 ![Recruiter Console Home](devfolio-media/cover-01-recruiter-home.png)
 ![Recruiter Session and Timeline](devfolio-media/cover-02-recruiter-session-timeline.png)
 
-### Candidate Consent & Passkey Registration
+### Candidate Consent
 ![Candidate Privacy Notice and Consent](devfolio-media/shot-03-candidate-consent.png)
-![Candidate Passkey Registration](devfolio-media/extra-04-candidate-passkey-step.png)
 
 ### Public Receipt Verification & Tamper Detection
 ![Receipt Verified](devfolio-media/cover-03-verify-receipt.png)

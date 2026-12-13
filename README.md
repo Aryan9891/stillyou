@@ -2,8 +2,7 @@
 
 **Continuous candidate presence and passkey continuity for remote interviews.**
 
-**Live App:** https://stillyou-chi.vercel.app  
-**Source Code:** https://github.com/Aryan9891/stillyou
+**Live App:** https://stillyou-chi.vercel.app
 
 StillYou answers one specific question for remote hiring: **is the person in this interview the same live person who enrolled, all the way through?**
 

@@ -2,6 +2,9 @@
 
 **Continuous candidate presence and passkey continuity for remote interviews.**
 
+**Live App:** https://stillyou-chi.vercel.app  
+**Source Code:** https://github.com/Aryan9891/stillyou
+
 StillYou answers one specific question for remote hiring: **is the person in this interview the same live person who enrolled, all the way through?**
 
 
@@ -19,6 +22,26 @@ It is **not** a magic deepfake detector. Instead, it raises the cost of imperson
 | **Cryptographic Continuity** | Relies only on pixels | Combines **on-device face continuity** with **WebAuthn passkey re-assertions** on every surprise re-check |
 | **Auditability** | Proprietary dashboard logs | **Ed25519-signed receipt** verifiable on `/verify` against the server's own public key |
 | **Threat Model** | Claims 99.9% detection | **Honest threat model** (`/threat-model`): explicitly documents what is caught and what may get through (e.g., virtual cameras, modified browsers) |
+
+---
+
+## Screenshots (Live Site)
+
+### Recruiter Console & Live Evidence Timeline
+![Recruiter Console Home](devfolio-media/cover-01-recruiter-home.png)
+![Recruiter Session and Timeline](devfolio-media/cover-02-recruiter-session-timeline.png)
+
+### Candidate Consent & Passkey Registration
+![Candidate Privacy Notice and Consent](devfolio-media/shot-03-candidate-consent.png)
+![Candidate Passkey Registration](devfolio-media/extra-04-candidate-passkey-step.png)
+
+### Public Receipt Verification & Tamper Detection
+![Receipt Verified](devfolio-media/cover-03-verify-receipt.png)
+![Edited Receipt Failing Verification](devfolio-media/shot-01-edited-receipt-failed.png)
+
+### Biometric Deletion & Threat Model
+![Recruiter Console Deleted Biometrics](devfolio-media/shot-04-recruiter-deleted.png)
+![Threat Model and Privacy Architecture](devfolio-media/shot-02-threat-model.png)
 
 ---
 
